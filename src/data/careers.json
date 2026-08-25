@@ -1,0 +1,24 @@
+[
+  {
+    "id": "licenciatura-en-enfermeria",
+    "name": "Licenciatura en Enfermería",
+    "years": [
+      {
+        "id": "2-ano",
+        "name": "Segundo Año",
+        "subjects": [
+          {
+            "id": "cuidados-del-adulto-y-del-anciano",
+            "name": "Cuidados del Adulto y del Anciano",
+            "exams": [
+              {
+                "id": "segundo-parcial",
+                "name": "Segundo Parcial"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

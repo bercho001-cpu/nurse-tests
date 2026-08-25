@@ -1,0 +1,462 @@
+{
+  "examId": "segundo-parcial",
+  "title": "Segundo Parcial - Cuidados del Adulto y del Anciano",
+  "description": "Simulador de examen de opción múltiple con 35 preguntas basadas en las guías oficiales y casos clínicos sobre Sepsis, Tuberculosis, RCP Avanzado (AHA) y Sonda Nasogástrica.",
+  "questions": [
+    {
+      "id": "q1",
+      "category": "Sepsis",
+      "question": "¿Cuál es la diferencia fundamental entre septicemia y sepsis según el consenso clínico moderno?",
+      "options": [
+        "A) La septicemia es un proceso crónico, mientras que la sepsis es de inicio agudo.",
+        "B) La septicemia se refiere a la invasión y multiplicación de microorganismos en la sangre, mientras que la sepsis es la disfunción orgánica aguda provocada por la respuesta sistémica desregulada del huésped frente a la infección.",
+        "C) La sepsis es el shock terminal y la septicemia es la etapa local inicial.",
+        "D) Son términos idénticos en fisiopatología y tratamiento clínico."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La septicemia describe la presencia y multiplicación de bacterias o patógenos en el torrente circulatorio (bacteriemia con clínica). La sepsis, por su parte, es un síndrome clínico de respuesta desregulada del huésped ante una infección que genera una disfunción de órganos vitales con riesgo de muerte."
+    },
+    {
+      "id": "q2",
+      "category": "Sepsis",
+      "question": "En la sepsis por bacterias Gramnegativas, ¿qué estructura de la pared celular bacteriana desencadena de forma masiva la cascada inflamatoria?",
+      "options": [
+        "A) El peptidoglicano denso de la membrana externa.",
+        "B) Las exotoxinas liberadas activamente por la bacteria viva.",
+        "C) El lipopolisacárido (LPS) o endotoxina de la membrana externa.",
+        "D) El ácido teicoico y lipoteicoico."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Las bacterias Gramnegativas poseen lipopolisacáridos (endotoxinas) en su membrana externa que, al romperse o lisarse la bacteria, activan intensamente los macrófagos, liberando citocinas proinflamatorias como TNF-alfa, IL-1 e IL-6, que causan vasodilatación y daño endotelial sistémico."
+    },
+    {
+      "id": "q3",
+      "category": "Sepsis",
+      "question": "¿Cuál es el criterio clínico definitorio para el diagnóstico de Shock Séptico?",
+      "options": [
+        "A) Fiebre mayor a 39 °C asociada a tos con expectoración purulenta.",
+        "B) Hipotensión persistente que requiere vasopresores para mantener una Presión Arterial Media (PAM) ≥ 65 mmHg y un nivel de lactato sérico > 2 mmol/L, a pesar de una adecuada reanimación con líquidos.",
+        "C) Recuento de leucocitos mayor a 12.000/μL con desviación a la izquierda.",
+        "D) Taquicardia superior a 110 lpm y oliguria menor a 30 mL/hora."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El shock séptico se define clínicamente por la presencia de hipotensión persistente que no responde a la carga inicial de fluidos, requiriendo el uso de vasopresores (ej. noradrenalina) para mantener PAM ≥ 65 mmHg, junto con lactato sérico elevado (> 2 mmol/L), lo que indica hipoxia y metabolismo anaeróbico celular."
+    },
+    {
+      "id": "q4",
+      "category": "Sepsis",
+      "question": "¿Cuáles son los criterios clínicos tradicionales para definir el Síndrome de Respuesta Inflamatoria Sistémica (SIRS)?",
+      "options": [
+        "A) Presión arterial sistólica < 90 mmHg, disnea, cefalea y letargia.",
+        "B) Temperatura > 38 °C o < 36 °C; Frecuencia cardíaca > 90 lpm; Frecuencia respiratoria > 20 rpm (o PaCO2 < 32 mmHg); Leucocitos > 12.000/μL, < 4.000/μL o > 10% de formas inmaduras.",
+        "C) Saturación de oxígeno < 90%, tos con hemoptisis, dolor torácico y edemas.",
+        "D) Glucemia > 180 mg/dL, urea > 50 mg/dL, creatinina > 2 mg/dL y oliguria."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El SIRS se diagnostica con la presencia de al menos 2 de los siguientes 4 criterios: 1) Temperatura > 38 °C o < 36 °C; 2) Frecuencia cardíaca > 90 lpm; 3) Frecuencia respiratoria > 20 rpm o PaCO2 < 32 mmHg; 4) Alteración leucocitaria (>12.000/μL, <4.000/μL o >10% de bandas)."
+    },
+    {
+      "id": "q5",
+      "category": "Sepsis",
+      "question": "Con respecto a la toma de hemocultivos en sospecha de sepsis, ¿cuál es el protocolo correcto de obtención?",
+      "options": [
+        "A) Tomar un único frasco de la línea del catéter venoso central inmediatamente y esperar 4 horas para el siguiente.",
+        "B) Obtener al menos 2 juegos (aerobio y anaerobio cada uno) mediante venopunciones periféricas en sitios independientes, antes de iniciar la terapia antibiótica. Si hay catéter venoso central (CVC) con más de 48 hs de colocado, tomar un juego del catéter y otro de vena periférica.",
+        "C) Iniciar antibióticos empíricos de amplio espectro de inmediato y tomar las muestras de sangre a las 24 horas.",
+        "D) Obtener una sola muestra de sangre periférica, mezclándola con solución heparinizada para evitar microcoágulos."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Se deben obtener al menos 2 juegos de hemocultivos de venopunciones independientes antes de iniciar antibióticos para optimizar el rédito diagnóstico. Si el paciente tiene un CVC > 48 hs, se indica tomar un juego a través del catéter y otro periférico para comparar el tiempo de positivación y descartar infección asociada a catéter."
+    },
+    {
+      "id": "q6",
+      "category": "Sepsis",
+      "question": "¿Cuál es la técnica correcta para obtener una muestra de urocultivo en un paciente que tiene colocada una sonda vesical permanente (Foley) desde hace 3 días?",
+      "options": [
+        "A) Desconectar la sonda de la bolsa colectora y dejar gotear el orificio en un frasco estéril.",
+        "B) Desinfectar el puerto de punción de la sonda, realizar una punción con aguja fina y jeringa estéril para aspirar la orina recién formada, o tomar del chorro medio si se retira la sonda.",
+        "C) Vaciar el contenido acumulado en la bolsa colectora directamente en el frasco estéril.",
+        "D) Limpiar el meato urinario externo y exprimir la sonda hasta que salga orina por gravedad."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Para evitar la contaminación con bacterias colonizantes del sistema colector, nunca se toma orina de la bolsa colectora. Se debe pinzar la sonda unos centímetros abajo por un breve período, desinfectar el puerto de goma específico de la sonda, aspirar con jeringa y aguja estériles, e irrigar de inmediato."
+    },
+    {
+      "id": "q7",
+      "category": "Sepsis",
+      "question": "Durante la fase hiperdinámica (shock caliente) del shock séptico, ¿cuáles son las manifestaciones clínicas predominantes?",
+      "options": [
+        "A) Piel pálida y fría, hipotermia marcada, bradicardia extrema y llenado capilar lento de 5 segundos.",
+        "B) Gasto cardíaco elevado, piel rubicunda, seca y caliente, pulso saltón, taquipnea y taquicardia secundaria a vasodilatación periférica.",
+        "C) Cianosis central, estupor profundo, hipotensión con bradipnea profunda y anuria completa.",
+        "D) Rigidez muscular generalizada, miosis pupilar bilateral e hipotensión arterial aislada."
+      ],
+      "correctAnswer": "B",
+      "explanation": "En la fase inicial o hiperdinámica (shock caliente), la masiva liberación de mediadores provoca una intensa vasodilatación sistémica (baja resistencia vascular). El corazón compensa aumentando el gasto cardíaco, lo que genera piel caliente, enrojecida, taquicardia y pulsos arteriales amplios o saltones."
+    },
+    {
+      "id": "q8",
+      "category": "Sepsis",
+      "question": "¿Qué representa la depuración o aclaramiento de lactato sérico en la reanimación del paciente séptico?",
+      "options": [
+        "A) El grado de filtración glomerular del riñón en fase de necrosis tubular.",
+        "B) Un indicador de éxito terapéutico que demuestra una mejora en la perfusión tisular y metabolismo celular aeróbico, idealmente con una reducción de al menos 10% cada 2 horas.",
+        "C) El nivel de acumulación de ácido láctico en el tercer espacio intersticial pulmonar.",
+        "D) Un marcador exclusivo de daño celular hepático irreversible."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El lactato es un subproducto del metabolismo anaeróbico debido a la hipoxia celular. Su monitorización y depuración progresiva (lactate clearance, idealmente >10% en las primeras horas de reanimación) indica que los tejidos están recuperando la perfusión de oxígeno celular adecuada."
+    },
+    {
+      "id": "q9",
+      "category": "Sepsis",
+      "question": "¿A qué se debe el edema generalizado y la formación de tercer espacio en un paciente con Sepsis?",
+      "options": [
+        "A) A una vasoconstricción selectiva de las arterias aferentes renales.",
+        "B) Al aumento generalizado de la permeabilidad vascular por daño endotelial mediado por citocinas, permitiendo el escape de proteínas y líquido al espacio intersticial.",
+        "C) A la sobrecarga de soluciones hipotónicas durante la reanimación de urgencia.",
+        "D) Al exceso de producción de albúmina por parte del hepatocito activado."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El daño endotelial extenso causado por las citocinas inflamatorias abre las uniones intercelulares de los capilares. Esto produce una fuga capilar masiva, permitiendo que el agua, electrolitos y proteínas (como la albúmina) escapen al espacio intersticial, causando edemas graves y depleción del volumen intravascular."
+    },
+    {
+      "id": "q10",
+      "category": "Sepsis",
+      "question": "El Síndrome de Disfunción Multiorgánica (SDMO) se define clínicamente como:",
+      "options": [
+        "A) La detención temporal de la función de un solo órgano (habitualmente el riñón) que recupera su función en menos de 24 horas.",
+        "B) La falla aguda y progresiva de dos o más sistemas orgánicos en un paciente con enfermedad aguda grave, tal que la homeostasis no puede mantenerse sin intervención médica.",
+        "C) El cese definitivo de la actividad cerebral detectado por electroencefalograma plano.",
+        "D) La complicación muscular y articular que sobreviene tras un reposo prolongado."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El SDMO representa la fase más severa del espectro de la sepsis, caracterizada por la alteración de la función de múltiples sistemas corporales (renal, hematológico, respiratorio, cardiovascular, etc.) donde los órganos no logran sostener sus funciones básicas por sí solos."
+    },
+    {
+      "id": "q11",
+      "category": "Tuberculosis",
+      "question": "¿Cuál es el agente etiológico de la Tuberculosis humana y cuál es su característica tintorial distintiva?",
+      "options": [
+        "A) Streptococcus pneumoniae; bacteria Grampositiva capsulada.",
+        "B) Mycobacterium tuberculosis (Bacilo de Koch); bacteria ácido-alcohol resistente (BAAR) que se tiñe con la tinción de Ziehl-Neelsen.",
+        "C) Candida albicans; hongo oportunista filamentoso de tinción Gram.",
+        "D) Pseudomonas aeruginosa; bacilo Gramnegativo productor de biopelículas."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Mycobacterium tuberculosis es un bacilo aerobio estricto que posee una gruesa pared rica en lípidos y ácidos micólicos. Esto le confiere resistencia a la decoloración por alcohol y ácido, de ahí su clasificación como Bacilo Ácido-Alcohol Resistente (BAAR), visualizado mediante tinción de Ziehl-Neelsen."
+    },
+    {
+      "id": "q12",
+      "category": "Tuberculosis",
+      "question": "Un paciente acude a la consulta presentando tos con expectoración de 20 días de evolución, fiebre vespertina, sudoración nocturna profusa, astenia y pérdida de peso involuntaria. ¿Qué sospecha diagnóstica y conducta de enfermería son prioritarias?",
+      "options": [
+        "A) Sospecha de asma agudo; administrar broncodilatadores en nebulización de inmediato y derivar a domicilio.",
+        "B) Sospecha de Tuberculosis (Sintomático Respiratorio); colocar mascarilla quirúrgica al paciente, aislarlo en una habitación ventilada y solicitar baciloscopia de esputo seriado.",
+        "C) Sospecha de Neumonía Lobar típica; iniciar oxigenoterapia de alto flujo a 15 L/min y administrar antipiréticos endovenosos.",
+        "D) Sospecha de EPOC reagudizado; recolectar muestra de orina de 24 horas y realizar radiografía de abdomen agudo."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La presencia de tos productiva por más de 15 días define clínicamente al 'Sintomático Respiratorio' para Tuberculosis. Ante este cuadro, que incluye fiebre vespertina y sudoración nocturna, es prioritario implementar medidas de aislamiento de la vía aérea (colocar barbijo quirúrgico al paciente para contener gotas de Flügge) e iniciar estudio bacteriológico con baciloscopia."
+    },
+    {
+      "id": "q13",
+      "category": "Tuberculosis",
+      "question": "¿En qué consiste la estrategia DOTS / TDO recomendada por la OMS para el tratamiento de la Tuberculosis?",
+      "options": [
+        "A) Tratamiento auto-administrado donde el paciente decide las dosis según su tolerancia digestiva.",
+        "B) Tratamiento Directamente Observado, donde un agente de salud u operador capacitado observa y documenta la ingesta de cada dosis de medicamento por parte del paciente para asegurar adherencia estricta y evitar multirresistencia.",
+        "C) Terapia de dosificación intravenosa continua realizada exclusivamente en salas de terapia intensiva.",
+        "D) Dosificación intermitente de antibióticos administrados semanalmente vía intramuscular profunda."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La estrategia DOTS/TDO (Tratamiento Directamente Observado) exige que un miembro del equipo de salud observe la toma directa de las dosis. Esto maximiza las tasas de curación, garantiza el cumplimiento total del esquema prolongado y previene la aparición de cepas resistentes (MDR-TB o XDR-TB)."
+    },
+    {
+      "id": "q14",
+      "category": "Tuberculosis",
+      "question": "En el esquema de tratamiento estándar para Tuberculosis de 6 meses (casos nuevos), ¿cuál es la duración y combinación farmacológica de la Fase Intensiva Inicial?",
+      "options": [
+        "A) Duración de 4 meses con Isoniazida y Rifampicina (HR).",
+        "B) Duración de 2 meses con 4 fármacos: Isoniazida, Rifampicina, Pirazinamida y Etambutol (HRZE).",
+        "C) Duración de 1 mes con Estreptomicina y Kanamicina vía intramuscular.",
+        "D) Duración de 6 meses con Rifampicina únicamente."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La Fase Intensiva o Inicial dura 2 meses y utiliza cuatro medicamentos bactericidas (HRZE: Isoniazida, Rifampicina, Pirazinamida y Etambutol) tomados diariamente (lunes a sábado). Su objetivo es eliminar rápidamente la mayor cantidad de bacilos activos y mitigar el riesgo de contagio."
+    },
+    {
+      "id": "q15",
+      "category": "Tuberculosis",
+      "question": "¿Cuál es el esquema y duración de la Fase de Sostén o Consolidación del tratamiento antituberculoso estándar de primera línea?",
+      "options": [
+        "A) 2 meses con Pirazinamida y Etambutol.",
+        "B) 4 meses con 2 fármacos: Isoniazida y Rifampicina (HR).",
+        "C) 6 meses con Estreptomicina en aerosol nasal.",
+        "D) 12 meses con Isoniazida únicamente para prevenir recidivas cerebrales."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La Fase de Sostén o Consolidación continúa después de la fase inicial, durando 4 meses y utilizando dos fármacos potentes (Isoniazida y Rifampicina, HR). El fin es erradicar los bacilos latentes o de crecimiento lento que quedan en las lesiones cavitarias."
+    },
+    {
+      "id": "q16",
+      "category": "Tuberculosis",
+      "question": "Un paciente en tratamiento con Isoniazida (H) refiere hormigueo y quemazón en manos y pies (neuritis periférica). ¿Cuál es la conducta recomendada?",
+      "options": [
+        "A) Administrar suplementos de Vitamina B12 con las comidas.",
+        "B) Suspender todos los antituberculosos permanentemente.",
+        "C) Administrar Piridoxina (Vitamina B6) profiláctica o terapéutica según indicación médica para revertir el déficit inducido.",
+        "D) Aplicar compresas de hielo local cada 4 horas."
+      ],
+      "correctAnswer": "C",
+      "explanation": "La Isoniazida compite con la piridoxina (Vitamina B6) e incrementa su excreción renal, provocando neuritis periférica. La administración de B6 previene y revierte este efecto adverso."
+    },
+    {
+      "id": "q17",
+      "category": "Tuberculosis",
+      "question": "Un paciente refiere que su orina, sudor y lágrimas se tornaron anaranjados. ¿Qué fármaco causa esto y qué educación se le debe brindar?",
+      "options": [
+        "A) Isoniazida; es signo de hemorragia renal inminente.",
+        "B) Rifampicina; tranquilizar explicando que es un efecto físico inofensivo debido a la excreción normal del fármaco.",
+        "C) Etambutol; indica toxicidad ocular y debe suspender el fármaco.",
+        "D) Pirazinamida; requiere dieta libre de carnes de forma inmediata."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La Rifampicina es un compuesto de color rojo-anaranjado brillante que tiñe los fluidos corporales. Es un signo inocuo que requiere educación anticipatoria para evitar el abandono del tratamiento."
+    },
+    {
+      "id": "q18",
+      "category": "Tuberculosis",
+      "question": "Un paciente bajo tratamiento antituberculoso estándar presenta dolores articulares intensos e hiperuricemia. ¿Qué fármaco está típicamente asociado?",
+      "options": [
+        "A) Isoniazida.",
+        "B) Rifampicina.",
+        "C) Pirazinamida (Z).",
+        "D) Estreptomicina."
+      ],
+      "correctAnswer": "C",
+      "explanation": "La Pirazinamida disminuye la excreción renal de uratos, induciendo hiperuricemia y artralgias que pueden desencadenar ataques agudos de gota."
+    },
+    {
+      "id": "q19",
+      "category": "Tuberculosis",
+      "question": "¿Cuál es la toxicidad grave más relevante del Etambutol (E) y qué control debe realizar enfermería periódicamente?",
+      "options": [
+        "A) Hepatotoxicidad fulminante; control diario de transaminasas.",
+        "B) Neuritis óptica con disminución de agudeza visual y pérdida de discriminación de colores (rojo-verde); requiere controles oftalmológicos periódicos.",
+        "C) Ototoxicidad vestibular; evaluar marcha y equilibrio.",
+        "D) Insuficiencia renal aguda; control estrecho de diuresis."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El Etambutol puede inducir una neuritis óptica dependiente de la dosis, afectando la agudeza visual y la discriminación de los colores rojo y verde. Debe evaluarse la visión periódicamente."
+    },
+    {
+      "id": "q20",
+      "category": "Tuberculosis",
+      "question": "¿Cuáles son las dos toxicidades sistémicas principales de la Estreptomicina por las que se debe vigilar estrechamente al paciente?",
+      "options": [
+        "A) Cardiotoxicidad y mielosupresión.",
+        "B) Ototoxicidad (VIII par craneal - audición/equilibrio) y Nefrotoxicidad.",
+        "C) Neurotoxicidad central y pancreatitis.",
+        "D) Fibrosis pulmonar e hipotiroidismo."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La Estreptomicina es un aminoglucósido cuyos principales efectos adversos limitantes son la ototoxicidad (vértigo, acúfenos o hipoacusia por daño cocleovestibular) y la nefrotoxicidad (daño renal agudo)."
+    },
+    {
+      "id": "q21",
+      "category": "Tuberculosis",
+      "question": "En el ámbito hospitalario, ¿cuál es el aislamiento correcto para un paciente diagnosticado con Tuberculosis pulmonar bacilífera activa?",
+      "options": [
+        "A) Aislamiento por contacto: guantes estériles y bata.",
+        "B) Aislamiento respiratorio/vía aérea: habitación individual con presión negativa; uso de mascarilla N95 por el personal de salud y quirúrgica en el paciente durante traslados.",
+        "C) Aislamiento protector invertido con presión positiva.",
+        "D) Ubicación en sala común abierta con mampara divisoria."
+      ],
+      "correctAnswer": "B",
+      "explanation": "M. tuberculosis se transmite por microgotas que flotan en el aire. Exige habitación con presión negativa, personal con respirador N95/FFP2 y el paciente con barbijo quirúrgico cuando está fuera del aislamiento."
+    },
+    {
+      "id": "q22",
+      "category": "Soporte Vital",
+      "question": "¿Cuál es la tríada clínica inequívoca para el diagnóstico de Paro Cardiorrespiratorio (PCR) en un adulto?",
+      "options": [
+        "A) Midriasis pupilar, cianosis acra y taquicardia refleja.",
+        "B) Inconsciencia (falta de respuesta), Apnea o respiración agónica (gasping/boqueo) y Ausencia de pulso central (carotídeo o femoral) palpable dentro de 5 a 10 segundos.",
+        "C) Hipotensión severa, sudoración fría y bradicardia extrema.",
+        "D) Dolor opresivo retroesternal, disnea y parálisis de miembros."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El diagnóstico de PCR se basa en constatar inconsciencia (no responde), falta de respiración (apnea o gasping) y ausencia de pulso central palpable en un tiempo máximo de 10 segundos para iniciar maniobras."
+    },
+    {
+      "id": "q23",
+      "category": "Soporte Vital",
+      "question": "Fisiopatológicamente, ¿a partir de qué lapso de tiempo sin flujo sanguíneo cerebral efectivo se genera daño neuronal irreversible?",
+      "options": [
+        "A) De 1 a 2 minutos.",
+        "B) De 4 a 6 minutos.",
+        "C) De 15 a 20 minutos.",
+        "D) De 30 a 45 minutos."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El cerebro es sumamente sensible a la falta de oxígeno. El daño neuronal irreversible se inicia entre los 4 y 6 minutos de interrupción circulatoria completa."
+    },
+    {
+      "id": "q24",
+      "category": "Soporte Vital",
+      "question": "En la reanimación cardiopulmonar avanzada del adulto, ¿cuál es la justificación de la secuencia C-A-B propuesta por la AHA?",
+      "options": [
+        "A) Facilitar la intubación traqueal como primera medida.",
+        "B) Priorizar las compresiones torácicas (Circulación) para garantizar de inmediato la perfusión cerebral y miocárdica, minimizando el retraso circulatorio.",
+        "C) Evitar por completo la necesidad de ventilar al paciente durante toda la reanimación.",
+        "D) Disminuir el riesgo de fracturas costales iniciales."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La secuencia C-A-B prioriza la circulación porque en los primeros minutos de un paro de causa cardíaca, la sangre conserva oxígeno. Lo crítico es movilizarla activamente mediante compresiones."
+    },
+    {
+      "id": "q25",
+      "category": "Soporte Vital",
+      "question": "Para realizar compresiones torácicas de alta calidad en un adulto, ¿cuáles son los parámetros clave recomendados?",
+      "options": [
+        "A) Frecuencia de 80 a 100 cpm; profundidad de 3 a 4 cm; mantener el tórax comprimido continuamente.",
+        "B) Frecuencia de 100 a 120 cpm; profundidad de al menos 5 cm y máximo 6 cm; permitir la reexpansión torácica completa tras cada compresión; minimizar interrupciones (<10 seg) y evitar hiperventilación.",
+        "C) Frecuencia libre mayor a 140 cpm; profundidad de 7 cm; pausar cada 15 segundos para valorar.",
+        "D) Frecuencia de 90 cpm; profundidad variable según peso; ventilar enérgicamente cada 5 compresiones."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La RCP de alta calidad requiere frecuencias de 100-120 cpm, profundidad de 5 a 6 cm en el adulto, descompresión torácica completa para el llenado de las cámaras cardíacas, e interrupciones breves (<10 s)."
+    },
+    {
+      "id": "q26",
+      "category": "Soporte Vital",
+      "question": "¿Cuál es la relación compresión-ventilación estándar recomendada para RCP básica en un adulto con vía aérea no asegurada?",
+      "options": [
+        "A) 15 compresiones por 2 ventilaciones (15:2) en todos los casos.",
+        "B) 30 compresiones por 2 ventilaciones (30:2) tanto para 1 como para 2 reanimadores.",
+        "C) 5 compresiones por 1 ventilación (5:1) alternando continuamente.",
+        "D) Compresiones continuas a 100 cpm sin realizar ventilaciones en ningún momento."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Para un adulto con vía aérea no asegurada, se aplica la relación 30:2, independientemente de si hay uno o dos rescatadores, para optimizar la perfusión sistémica."
+    },
+    {
+      "id": "q27",
+      "category": "Soporte Vital",
+      "question": "Colocado un dispositivo avanzado para la vía aérea (tubo endotraqueal o supraglótico) en el adulto, ¿cómo se coordinan las compresiones y ventilaciones?",
+      "options": [
+        "A) Continuar con la relación de 30:2 deteniendo el masaje para ventilar.",
+        "B) Proporcionar compresiones continuas (sin interrupciones) a 100-120 cpm, y administrar 1 ventilación cada 6 segundos (10 ventilaciones/minuto) de forma asincrónica.",
+        "C) Detener las compresiones y ventilar de 20 a 24 veces por minuto.",
+        "D) Disminuir las compresiones a 80 cpm y ventilar cada 3 segundos."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Con vía aérea avanzada colocada, no se pausa para ventilar. El reanimador comprime continuamente a 100-120 cpm, mientras que el otro ventila de forma constante e independiente a 1 ventilación cada 6 segundos."
+    },
+    {
+      "id": "q28",
+      "category": "Soporte Vital",
+      "question": "¿Cuáles son los ritmos electrocardiográficos clasificados como desfibrilables en un paro cardíaco?",
+      "options": [
+        "A) Asistolia y Actividad Eléctrica Sin Pulso (AESP).",
+        "B) Fibrilación Ventricular (FV) y Taquicardia Ventricular Sin Pulso (TVSP).",
+        "C) Bloqueo Auriculoventricular de tercer grado y Bradicardia extrema.",
+        "D) Fibrilación Auricular con respuesta rápida y Extrasístoles aisladas."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Los únicos ritmos desfibrilables son la Fibrilación Ventricular (FV) y la Taquicardia Ventricular Sin Pulso (TVSP), donde la descarga busca despolarizar el miocardio para permitir que retome el control un marcapasos natural."
+    },
+    {
+      "id": "q29",
+      "category": "Soporte Vital",
+      "question": "¿Cuáles son los ritmos electrocardiográficos clasificados como NO desfibrilables que requieren RCP y adrenalina precoz?",
+      "options": [
+        "A) Fibrilación Ventricular (FV) y Taquicardia Ventricular Sin Pulso (TVSP).",
+        "B) Asistolia (línea plana) y Actividad Eléctrica Sin Pulso (AESP; ritmo organizado pero sin pulso palpable).",
+        "C) Flutter Auricular y Síndrome de Wolff-Parkinson-White.",
+        "D) Taquicardia Paroxística Supraventricular con pulso inestable."
+      ],
+      "correctAnswer": "B",
+      "explanation": "La Asistolia y la Actividad Eléctrica Sin Pulso (AESP) son ritmos no desfibrilables. El tratamiento prioritario consiste en compresiones continuas, adrenalina 1 mg cada 3 a 5 min y reversión de causas de base."
+    },
+    {
+      "id": "q30",
+      "category": "Soporte Vital",
+      "question": "En la RCP avanzada, ¿cuáles son las causas potencialmente reversibles conocidas como las '5 H'?",
+      "options": [
+        "A) Hipertensión, Hipertermia, Hipernatremia, Hernia cerebral, Hemofilia.",
+        "B) Hipovolemia, Hipoxia, Hidrogeniones (acidosis), Hipo/Hiperpotasemia (trastornos del potasio) e Hipotermia.",
+        "C) Hepatitis, Hipoacusia, Hiperglucemia, Hipoalbuminemia, Hidrocefalia.",
+        "D) Hipotonía, Hemofilia, Herpes simple, Hiperuricemia, Hipotiroidismo."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Las '5 H' representan causas reversibles fundamentales que se deben identificar y corregir activamente: Hipovolemia, Hipoxia, Acidosis (Hidrogeniones), desbalances de potasio e Hipotermia."
+    },
+    {
+      "id": "q31",
+      "category": "Soporte Vital",
+      "question": "En la RCP avanzada, ¿cuáles son las causas potencialmente reversibles conocidas como las '5 T'?",
+      "options": [
+        "A) Taquicardia, Traumatismo, Trombocitopenia, Tiroiditis, Tétanos.",
+        "B) Tensión (Neumotórax a tensión), Taponamiento cardíaco, Tóxicos (sobredosis), Trombosis pulmonar (TEP) y Trombosis coronaria (IAM).",
+        "C) Tifus, Tuberculosis, Traqueitis, Temblores, Trombosis venosa.",
+        "D) Tos convulsa, Timpanismo, Tofos gotosos, Tendinitis, Traumatismo muscular."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Las '5 T' son causas obstructivas o mecánicas reversibles: Neumotórax a Tensión, Taponamiento cardíaco, Tóxicos (drogas/medicamentos), Trombosis pulmonar y Trombosis coronaria."
+    },
+    {
+      "id": "q32",
+      "category": "Nutrición Enteral",
+      "question": "¿Cuál es el método considerado 'estándar de oro' (gold standard) para verificar la ubicación de una SNG antes de iniciar la alimentación o medicación?",
+      "options": [
+        "A) Inyectar 20 mL de aire y auscultar el gorgoteo en epigastrio.",
+        "B) Realizar una radiografía de tórax/abdomen que confirme la trayectoria y el paso del extremo distal por debajo del diafragma.",
+        "C) Aspirar contenido gástrico y verificar el color macroscópico.",
+        "D) Introducir el extremo proximal en un vaso de agua y observar si burbujea."
+      ],
+      "correctAnswer": "B",
+      "explanation": "El estándar de oro indiscutible es la radiografía para asegurar que no hay colocación inadvertida en vía aérea o esófago. La auscultación es poco fiable y desaconsejada como método único."
+    },
+    {
+      "id": "q33",
+      "category": "Nutrición Enteral",
+      "question": "¿Cuál es la posición corporal correcta del paciente durante la alimentación enteral y por cuánto tiempo se debe mantener posterior a ella?",
+      "options": [
+        "A) Posición de decúbito supino estricto (0°); mantener todo el día.",
+        "B) Posición de fowler o semi-fowler (cabecera elevada 30° a 45°); mantener durante la infusión y hasta 1 a 2 horas posterior a la finalización.",
+        "C) Posición de sims o decúbito lateral izquierdo.",
+        "D) Posición de Trendelenburg invertida con la cabeza hacia abajo por 30 minutos."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Mantener al paciente semi-incorporado (30°-45°) previene la regurgitación y disminuye de manera crucial el riesgo de broncoaspiración pulmonar por reflujo."
+    },
+    {
+      "id": "q34",
+      "category": "Nutrición Enteral",
+      "question": "Al medir el Volumen Residual Gástrico (VRG) antes de alimentar por SNG, aspira 150 mL de contenido gástrico. ¿Qué conducta es correcta?",
+      "options": [
+        "A) Desechar los 150 mL, suspender la toma definitiva de alimento y avisar.",
+        "B) Reinyectar el residuo de 150 mL lentamente para evitar pérdidas de jugos y electrolitos, lavar la sonda con 30 mL de agua tibia y proceder a administrar el alimento programado.",
+        "C) Dejar la sonda abierta a gravedad y desechar la jeringa.",
+        "D) Administrar doble dosis para compensar el retraso metabólico."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Un residual gástrico < 200-250 mL es normal. Debe reinyectarse para prevenir desbalances hidroelectrolíticos severos, permeabilizar y continuar la alimentación de forma normal."
+    },
+    {
+      "id": "q35",
+      "category": "Nutrición Enteral",
+      "question": "¿Cuál es la técnica recomendada de enfermería para administrar comprimidos sólidos por SNG?",
+      "options": [
+        "A) Disolver el comprimido entero directamente dentro de la fórmula enteral.",
+        "B) Triturar cada fármaco por separado hasta obtener polvo extrafino, disolverlo en 15-30 mL de agua tibia, administrar individualmente por gravedad, e irrigar antes, entre fármacos (15 mL) y al finalizar (30-50 mL). Nunca mezclarlos con la fórmula.",
+        "C) Empujar el comprimido entero usando el émbolo de una jeringa.",
+        "D) Disolver los comprimidos en gaseosas ácidas para acelerar la digestión."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Triturar finamente e irrigar antes, entre y después evita obstrucciones de la sonda y previene interacciones químicas nocivas o precipitaciones entre fármacos o la propia nutrición."
+    }
+  ]
+}

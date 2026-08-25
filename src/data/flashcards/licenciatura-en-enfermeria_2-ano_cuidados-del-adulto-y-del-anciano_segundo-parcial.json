@@ -1,0 +1,137 @@
+{
+  "examId": "segundo-parcial",
+  "cards": [
+    {
+      "id": "fc1",
+      "category": "Sepsis",
+      "front": "¿Qué es la Sepsis según el consenso Sepsis-3?",
+      "back": "Es una disfunción orgánica aguda potencialmente mortal causada por una respuesta desregulada del huésped frente a una infección grave."
+    },
+    {
+      "id": "fc2",
+      "category": "Sepsis",
+      "front": "¿Cuál es la diferencia entre Septicemia y Sepsis?",
+      "back": "Septicemia es la multiplicación activa de patógenos en el torrente circulatorio. Sepsis es la disfunción orgánica severa debida a la respuesta sistémica desregulada."
+    },
+    {
+      "id": "fc3",
+      "category": "Sepsis",
+      "front": "¿Por qué las infecciones por Gramnegativos y hongos son más letales en sepsis?",
+      "back": "Debido a la gran liberación de endotoxinas (Gram-) o complejidad antigénica (hongos) que desatan una severa inestabilidad hemodinámica y resistencia antibiótica."
+    },
+    {
+      "id": "fc4",
+      "category": "Sepsis",
+      "front": "¿Cuáles son las 4 variables clínicas evaluadas en el SIRS?",
+      "back": "1) Temperatura (>38 °C o <36 °C), 2) Frecuencia cardíaca (>90 lpm), 3) Frecuencia respiratoria (>20 rpm o PaCO2 <32 mmHg), 4) Leucocitos (>12.000, <4.000 o >10% bandas)."
+    },
+    {
+      "id": "fc5",
+      "category": "Sepsis",
+      "front": "¿Cuál es la regla áurea de los Hemocultivos en sepsis?",
+      "back": "Tomar al menos 2 juegos de venopunciones periféricas independientes ANTES de iniciar antibióticos. Si hay CVC >48 hs, tomar 1 del CVC y 1 periférico."
+    },
+    {
+      "id": "fc6",
+      "category": "Sepsis",
+      "front": "¿Cómo se toma una muestra de Urocultivo de una sonda permanente?",
+      "back": "Se pinza la sonda temporalmente, se desinfecta el puerto de goma específico y se aspira con jeringa y aguja estéril. Nunca de la bolsa colectora."
+    },
+    {
+      "id": "fc7",
+      "category": "Sepsis",
+      "front": "¿Cuál es el sello clínico característico del Shock Séptico?",
+      "back": "Hipotensión persistente que requiere vasopresores para mantener una PAM ≥ 65 mmHg y lactato > 2 mmol/L, a pesar de una adecuada reanimación con líquidos."
+    },
+    {
+      "id": "fc8",
+      "category": "Sepsis",
+      "front": "¿Cuáles son los signos del shock caliente (hiperdinámico)?",
+      "back": "Gasto cardíaco alto, vasodilatación masiva, piel rubicunda, seca y caliente al tacto, taquicardia y pulso amplio/saltón."
+    },
+    {
+      "id": "fc9",
+      "category": "Sepsis",
+      "front": "¿Qué indica el aclaramiento (clearance) de lactato sérico?",
+      "back": "Indica el éxito de la reanimación tisular (idealmente reducción ≥10% cada 2 hs) reflejando un retorno al metabolismo celular aeróbico."
+    },
+    {
+      "id": "fc10",
+      "category": "Sepsis",
+      "front": "¿Por qué se forma edema generalizado (tercer espacio) en sepsis?",
+      "back": "Las citocinas dañan el endotelio aumentando la permeabilidad capilar, lo que causa la fuga masiva de proteínas y líquido al espacio intersticial."
+    },
+    {
+      "id": "fc11",
+      "category": "Sepsis",
+      "front": "¿Qué es el Síndrome de Disfunción Multiorgánica (SDMO)?",
+      "back": "Falla aguda y progresiva de 2 o más sistemas de órganos en un paciente crítico, donde la homeostasis corporal no puede mantenerse sin terapia de soporte."
+    },
+    {
+      "id": "fc12",
+      "category": "Tuberculosis",
+      "front": "¿Qué tipo de patógeno causa la Tuberculosis y cómo se detecta?",
+      "back": "Mycobacterium tuberculosis (Bacilo de Koch), una bacteria ácido-alcohol resistente (BAAR) que se tiñe con la técnica de Ziehl-Neelsen."
+    },
+    {
+      "id": "fc13",
+      "category": "Tuberculosis",
+      "front": "¿Cuál es la tríada clínica de sospecha de TBC activa?",
+      "back": "1) Tos productiva mayor a 15 días (Sintomático Respiratorio), 2) Fiebre vespertina y sudoración nocturna profusa, 3) Pérdida de peso y hemoptisis."
+    },
+    {
+      "id": "fc14",
+      "category": "Tuberculosis",
+      "front": "¿En qué consiste la estrategia DOTS / TDO?",
+      "back": "Tratamiento Directamente Observado: exige que un agente de salud verifique visualmente la ingesta diaria de cada fármaco para garantizar la adherencia."
+    },
+    {
+      "id": "fc15",
+      "category": "Tuberculosis",
+      "front": "¿Cuál es la fase intensiva inicial del tratamiento antituberculoso estándar?",
+      "back": "Dura 2 meses y asocia 4 fármacos bactericidas diarios: Isoniazida, Rifampicina, Pirazinamida y Etambutol (HRZE)."
+    },
+    {
+      "id": "fc16",
+      "category": "Tuberculosis",
+      "front": "¿Cuál es el principal adverso de la Isoniazida (H) y cómo se previene?",
+      "back": "Hepatotoxicidad y Neuritis Periférica. Se previene administrando concomitantemente Piridoxina (Vitamina B6)."
+    },
+    {
+      "id": "fc17",
+      "category": "Tuberculosis",
+      "front": "¿Qué efecto inocuo de la Rifampicina (R) alarma al paciente?",
+      "back": "La coloración rojo-anaranjada de orina, saliva, sudor, lágrimas y saliva. Requiere educación anticipatoria de enfermería."
+    },
+    {
+      "id": "fc18",
+      "category": "Tuberculosis",
+      "front": "¿Qué toxicidad causa el Etambutol (E) y cómo se vigila?",
+      "back": "Neuritis óptica con alteración visual y de discriminación de colores (rojo-verde). Exige valoración visual periódica."
+    },
+    {
+      "id": "fc19",
+      "category": "Tuberculosis",
+      "front": "¿Qué aislamiento hospitalario requiere la Tuberculosis activa?",
+      "back": "Aislamiento respiratorio estricto de vía aérea: habitación individual con presión negativa; respirador N95/FFP2 para el personal de salud."
+    },
+    {
+      "id": "fc20",
+      "category": "Soporte Vital",
+      "front": "¿Cuáles son los pilares clave de la RCP de alta calidad?",
+      "back": "100-120 compresiones por minuto, 5-6 cm de profundidad, permitir reexpansión completa, minimizar interrupciones (<10s) y evitar hiperventilar."
+    },
+    {
+      "id": "fc21",
+      "category": "Soporte Vital",
+      "front": "¿Cuáles son los ritmos desfibrilables en un PCR?",
+      "back": "Fibrilación Ventricular (FV) y Taquicardia Ventricular Sin Pulso (TVSP)."
+    },
+    {
+      "id": "fc22",
+      "category": "Nutrición Enteral",
+      "front": "¿Cómo se previene la broncoaspiración durante la alimentación por SNG?",
+      "back": "Mantener al paciente en posición Fowler/Semi-Fowler (30°-45°) durante toda la alimentación y por 1 a 2 horas posterior a finalizarla."
+    }
+  ]
+}
