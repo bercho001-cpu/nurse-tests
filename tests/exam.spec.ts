@@ -8,7 +8,7 @@ test.describe('Multiple-Choice Exam Simulator', () => {
 
   test('should load the exam container and show the first question', async ({ page }) => {
     await expect(page.locator('h1')).toContainText('Simulador de Examen');
-    await expect(page.locator('text=Pregunta 1 de 30')).toBeVisible();
+    await expect(page.locator('text=Pregunta 1 de 15')).toBeVisible();
 
     // The first question text should be present
     const questionText = page.locator('[data-testid="question-text"]');
@@ -35,8 +35,8 @@ test.describe('Multiple-Choice Exam Simulator', () => {
   });
 
   test('should allow stepping through the test and view score at the end', async ({ page }) => {
-    // Loop through exactly 30 questions
-    for (let i = 1; i <= 30; i++) {
+    // Loop through exactly 15 questions
+    for (let i = 1; i <= 15; i++) {
       const option = page.locator('[data-testid="option-button"]').first();
       await option.click();
       
@@ -55,7 +55,8 @@ test.describe('Multiple-Choice Exam Simulator', () => {
     await retryBtn.click();
 
     // Back to question 1
-    await expect(page.locator('text=Pregunta 1 de 30')).toBeVisible();
+    await expect(page.locator('text=Pregunta 1 de 15')).toBeVisible();
   });
 });
+
 

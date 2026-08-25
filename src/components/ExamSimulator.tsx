@@ -27,7 +27,7 @@ export default function ExamSimulator({ database }: ExamSimulatorProps) {
   const [showResults, setShowResults] = useState(false);
 
   const [activeQuestions] = useState(() => {
-    return shuffleArray(database.questions).slice(0, 30);
+    return shuffleArray(database.questions).slice(0, 15);
   });
 
   const currentQuestion = activeQuestions[currentIndex];
@@ -73,26 +73,26 @@ export default function ExamSimulator({ database }: ExamSimulatorProps) {
   const progressPercent = Math.round((currentIndex / totalQuestions) * 100);
 
   return (
-    <div className="mx-auto max-w-2xl px-4 py-8 w-full">
-      <div className="mb-6 space-y-2">
-        <div className="flex items-center justify-between text-xs font-bold text-slate-400 uppercase tracking-widest">
-          <span>{database.title} (Aleatorio)</span>
+    <div className="w-full max-w-xl mx-auto px-3 py-4 sm:px-6 sm:py-8">
+      <div className="mb-4 sm:mb-6 space-y-1.5">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-wider">
+          <span className="truncate max-w-[260px] sm:max-w-none">{database.title} (Aleatorio)</span>
           <span>Pregunta {currentIndex + 1} de {totalQuestions}</span>
         </div>
-        <div className="h-2 w-full bg-slate-200 rounded-full overflow-hidden">
+        <div className="h-1.5 w-full bg-slate-200 rounded-full overflow-hidden">
           <div className="h-full bg-clinical-500 duration-500 transition-all rounded-full" style={{ width: `${progressPercent}%` }} />
         </div>
       </div>
 
-      <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-6">
-        <div className="flex items-start gap-3">
-          <HelpCircle className="w-6 h-6 text-clinical-600 shrink-0 mt-0.5" />
-          <h2 data-testid="question-text" className="text-base md:text-lg font-bold text-slate-800 leading-relaxed">
+      <div className="bg-white border border-slate-200 rounded-xl p-4 sm:p-6 md:p-8 shadow-sm space-y-4 sm:space-y-6">
+        <div className="flex items-start gap-2.5 sm:gap-3">
+          <HelpCircle className="w-5 h-5 text-clinical-600 shrink-0 mt-0.5" />
+          <h2 data-testid="question-text" className="text-sm sm:text-base font-extrabold text-slate-800 leading-snug">
             {currentQuestion.question}
           </h2>
         </div>
 
-        <div className="space-y-2.5">
+        <div className="space-y-2">
           {currentQuestion.options.map((option) => {
             const optionChar = option.trim().substring(0, 1).toUpperCase();
             const isSelected = selectedAnswer === optionChar;
@@ -104,10 +104,10 @@ export default function ExamSimulator({ database }: ExamSimulatorProps) {
             if (answered) {
               if (isCorrectOption) {
                 btnClass = 'border-green-500 bg-green-50/50 text-green-900 font-semibold ring-2 ring-green-500/10';
-                iconElement = <Check className="w-5 h-5 text-green-600 shrink-0" />;
+                iconElement = <Check className="w-4 h-4 text-green-600 shrink-0" />;
               } else if (isSelected) {
                 btnClass = 'border-red-500 bg-red-50/50 text-red-900 ring-2 ring-red-500/10';
-                iconElement = <X className="w-5 h-5 text-red-500 shrink-0" />;
+                iconElement = <X className="w-4 h-4 text-red-500 shrink-0" />;
               } else {
                 btnClass = 'border-slate-100 bg-slate-50/30 text-slate-400 opacity-60';
               }
@@ -116,9 +116,9 @@ export default function ExamSimulator({ database }: ExamSimulatorProps) {
             return (
               <button
                 key={optionChar} onClick={() => handleSelectAnswer(optionChar)} disabled={answered} data-testid="option-button"
-                className={`w-full p-4 rounded-xl border text-left text-xs md:text-sm transition-all flex items-center justify-between gap-3 ${btnClass}`}
+                className={`w-full p-3.5 rounded-lg border text-left text-xs sm:text-sm transition-all flex items-center justify-between gap-2 hover:scale-[1.005] active:scale-[0.99] ${btnClass}`}
               >
-                <span>{option}</span>
+                <span className="leading-snug">{option}</span>
                 {iconElement}
               </button>
             );
@@ -126,11 +126,11 @@ export default function ExamSimulator({ database }: ExamSimulatorProps) {
         </div>
 
         {answered && (
-          <div data-testid="explanation-box" className="p-4 rounded-xl bg-clinical-50/40 border border-clinical-100 text-left flex items-start gap-3 animate-pulse">
-            <AlertCircle className="w-5 h-5 text-clinical-600 shrink-0 mt-0.5" />
-            <div>
-              <h4 className="font-bold text-clinical-800 text-xs">Racional Clínico:</h4>
-              <p className="text-xs text-slate-600 mt-1 leading-relaxed">{currentQuestion.explanation}</p>
+          <div data-testid="explanation-box" className="p-3.5 rounded-lg bg-clinical-50/40 border border-clinical-100 text-left flex items-start gap-2">
+            <AlertCircle className="w-4 h-4 text-clinical-600 shrink-0 mt-0.5" />
+            <div className="space-y-0.5">
+              <h4 className="font-extrabold text-clinical-800 text-[10px] sm:text-xs">Racional Clínico:</h4>
+              <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed">{currentQuestion.explanation}</p>
             </div>
           </div>
         )}
@@ -138,14 +138,15 @@ export default function ExamSimulator({ database }: ExamSimulatorProps) {
         {answered && (
           <button
             onClick={handleNext} data-testid="next-button"
-            className="w-full flex items-center justify-center gap-2 px-5 py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm rounded-xl transition-all active:scale-95 shadow-md"
+            className="w-full flex items-center justify-center gap-1.5 px-4 py-3 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm rounded-lg transition-all active:scale-95 shadow"
           >
             <span>{currentIndex + 1 === totalQuestions ? 'Finalizar Examen' : 'Siguiente Pregunta'}</span>
-            <ArrowRight className="w-4 h-4" />
+            <ArrowRight className="w-3.5 h-3.5" />
           </button>
         )}
       </div>
     </div>
   );
 }
+
 
